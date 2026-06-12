@@ -1,20 +1,20 @@
 import React from 'react'
-import thali from '../assets/hero-thali.png'
+import thali from '../assets/royal-gujarati-thali.jpeg'
 import aamras from '../assets/aamras.png'
-import dhokla from '../assets/dhokla.png'
+import pickles from '../assets/multiple-pickles.jpg'
 import khandvi from '../assets/khandvi.png'
-import undhiyu from '../assets/undhiyu.png'
+import welcome from '../assets/traditional-welcome.jpg'
 import dining from '../assets/dining-room-12.jpg'
 import './FoodShowcase.css'
 
 const FoodShowcase = () => {
   const dishes = [
-    { name: 'Royal Gujarati Thali', img: thali, tag: 'The Masterpiece' },
-    { name: 'Saffron Aamras', img: aamras, tag: 'Seasonal Bliss' },
-    { name: 'Khaman Dhokla', img: dhokla, tag: 'Steamed Perfection' },
-    { name: 'Classic Khandvi', img: khandvi, tag: 'Hand-rolled Love' },
-    { name: 'Grand Undhiyu', img: undhiyu, tag: 'Seasonal Tradition' },
-    { name: 'Intimate Dining', img: dining, tag: 'The Atmosphere' },
+    { name: 'Traditional Welcome', img: welcome, tag: 'A WARM WELCOME' },
+    { name: 'Royal Gujarati Thali', img: thali, tag: 'SIGNATURE FEAST' },
+    { name: 'Intimate Dining', img: dining, tag: 'AN EVENING TO REMEMBER' },
+    { name: 'Multiple Pickles', img: pickles, tag: 'FLAVORS OF GUJARAT' },
+    { name: 'Classic Khandvi', img: khandvi, tag: 'TIMELESS FAVORITE' },
+    { name: 'Saffron Aamras', img: aamras, tag: 'SEASONAL DELIGHT' },
   ]
 
   return (

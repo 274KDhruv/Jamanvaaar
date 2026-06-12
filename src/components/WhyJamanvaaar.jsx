@@ -1,6 +1,7 @@
 import React from 'react'
 import { Users, Home, MapPin, Sparkles } from 'lucide-react'
 import { MatkaIllustration } from './GujaratiDecorations'
+import whyJamanvaaarImg from '../assets/why-jamanvaaar.JPG'
 import './WhyJamanvaaar.css'
 
 const WhyJamanvaaar = () => {
@@ -54,7 +55,7 @@ const WhyJamanvaaar = () => {
         <div className="why-visual-side fade-in">
           <div className="visual-composition">
             <div className="main-visual-box">
-              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1470" alt="Supper Club Atmosphere" />
+              <img src={whyJamanvaaarImg} alt="Supper Club Atmosphere" />
             </div>
             <div className="stats-overlay">
               <div className="stat-card">

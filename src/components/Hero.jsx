@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { Users, ArrowRight } from 'lucide-react'
 import { PaisleyCorner } from './GujaratiDecorations'
-import supperClubImg from '../assets/supper-club.png'
+import supperClubImg from '../assets/home-hero.JPG'
 import './Hero.css'
 
 const Hero = () => {

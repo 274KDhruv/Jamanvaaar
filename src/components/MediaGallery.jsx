@@ -5,17 +5,31 @@ import gallery3 from '../assets/gallery-experience-3.JPG'
 import gallery4 from '../assets/gallery-experience-4.JPG'
 import gallery5 from '../assets/gallery-experience-5.JPG'
 import gallery6 from '../assets/gallery-experience-6.JPG'
+import serve1 from '../assets/gallery-serve-1.JPG'
+import serve2 from '../assets/gallery-serve-2.JPG'
 import './MediaGallery.css'
+
+const galleryPattern = [
+  'gallery-item-feature',
+  'gallery-item-support',
+  'gallery-item-support',
+  'gallery-item-feature',
+  'gallery-item-third',
+  'gallery-item-third',
+  'gallery-item-third',
+]
 
 const MediaGallery = () => {
   const [activeIndex, setActiveIndex] = useState(null)
 
   const images = [
-    { src: gallery2, alt: 'Guests enjoying a Jamanvaaar dining experience' },
-    { src: gallery3, alt: 'Jamanvaaar host with guests in traditional attire' },
-    { src: gallery4, alt: 'Guest enjoying a traditional Gujarati thali' },
-    { src: gallery5, alt: 'Founder with guests at Jamanvaaar' },
-    { src: gallery6, alt: 'Founder serving guests at the dining table' },
+    { src: serve1, alt: 'Tejal serving guests at the Jamanvaaar dining table' },
+    { src: gallery3, alt: 'Family and group portrait at Jamanvaaar' },
+    { src: gallery4, alt: 'Guests enjoying food at Jamanvaaar' },
+    { src: gallery2, alt: 'Dining table experience at Jamanvaaar' },
+    { src: gallery5, alt: 'Group photo at Jamanvaaar' },
+    { src: gallery6, alt: 'Food detail from the Jamanvaaar thali' },
+    { src: serve2, alt: 'Celebration moment during Jamanvaaar service' },
   ]
 
   const moveLightbox = (direction) => {
@@ -49,7 +63,7 @@ const MediaGallery = () => {
         {images.map((img, index) => (
           <button
             key={img.src}
-            className="gallery-item fade-in"
+            className={`gallery-item ${galleryPattern[index % galleryPattern.length]} fade-in`}
             style={{ animationDelay: `${index * 0.1}s` }}
             onClick={() => setActiveIndex(index)}
             type="button"

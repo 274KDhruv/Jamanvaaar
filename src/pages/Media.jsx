@@ -32,7 +32,10 @@ const Media = () => {
         </div>
 
         <div className="gallery-section-premium section-padding fade-in">
-          <h3 className="section-title text-center" style={{ marginBottom: '50px' }}>What You'll Experience</h3>
+          <div className="section-header text-center">
+            <h3 className="section-title">Moments at Jamanvaaar</h3>
+            <p className="section-lead">A collection of memories, conversations, celebrations, and shared meals.</p>
+          </div>
           <MediaGallery />
         </div>
 
