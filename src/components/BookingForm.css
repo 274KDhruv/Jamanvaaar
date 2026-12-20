@@ -44,6 +44,24 @@
   box-shadow: 0 0 0 3px rgba(196, 89, 58, 0.08);
 }
 
+.booking-form-honeypot {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.booking-error {
+  margin: 0 0 16px;
+  color: #a32025;
+  font-weight: 500;
+}
+
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -83,6 +101,13 @@
 
 .btn-block:hover::before {
   left: 100%;
+}
+
+.btn-block:disabled,
+.btn-block:disabled:hover {
+  cursor: wait;
+  transform: none;
+  box-shadow: 0 4px 15px rgba(139, 29, 34, 0.2);
 }
 
 .form-note {

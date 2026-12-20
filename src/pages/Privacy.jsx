@@ -64,9 +64,9 @@ const Privacy = () => {
             </p>
             <p style={{ marginTop: '10px', fontWeight: '500' }}>
               The short version: We collect your name, phone number, email, number of guests,
-              date preference, and any special requests — only to confirm your seat and to send you
-              future dinner invitations. We do not sell your data. We do not share it with
-              advertisers. We do not store it permanently. We do not collect children's data.
+              preferred booking date, and any special requests to respond to your booking enquiry.
+              Enquiry details are sent to our business mailbox. We do not sell your data or share
+              it with advertisers.
             </p>
           </div>
 
@@ -168,12 +168,12 @@ const Privacy = () => {
                   </tr>
                   <tr>
                     <td><strong>Phone Number</strong></td>
-                    <td>To confirm booking and communicate via WhatsApp</td>
+                    <td>To respond to your booking enquiry and communicate about it</td>
                     <td>Yes</td>
                   </tr>
                   <tr>
                     <td><strong>Email Address</strong></td>
-                    <td>To send booking confirmation and future invitations</td>
+                    <td>To respond to your booking enquiry and communicate about it</td>
                     <td>Yes</td>
                   </tr>
                   <tr>
@@ -182,8 +182,8 @@ const Privacy = () => {
                     <td>Yes</td>
                   </tr>
                   <tr>
-                    <td><strong>Preferred Date & Time</strong></td>
-                    <td>To assign your specific session slot</td>
+                    <td><strong>Preferred Booking Date</strong></td>
+                    <td>To assess availability for your requested date</td>
                     <td>Yes</td>
                   </tr>
                   <tr>
@@ -292,18 +292,20 @@ const Privacy = () => {
           {/* Section 5 */}
           <section id="sec-5" className="legal-section">
             <span className="section-label">Section 05</span>
-            <h2 className="section-heading-premium">Data Retention — We Do Not Store Your Data Permanently</h2>
+            <h2 className="section-heading-premium">Booking Enquiry Email Retention</h2>
             <div className="legal-text">
-              <p>Jamanvaaar is an intimate supper club of 8 people — not a data company.</p>
+              <p>
+                Booking enquiries submitted through this website are sent to
+                {' '}<a href="mailto:info@jamanvaaar.com" style={{ color: 'var(--primary-red)', textDecoration: 'underline' }}>info@jamanvaaar.com</a>
+                {' '}for follow-up. This website does not set or enforce a retention period for
+                messages stored in the business mailbox.
+              </p>
             </div>
-            <ul className="legal-list">
-              <li>Reservation data is used only to confirm bookings for our 8-seat sessions.</li>
-              <li>After your dining experience, your data is retained briefly solely to send future dinner invitations.</li>
-              <li>If you request removal, your data is deleted within 7 business days.</li>
-              <li>We do not sell, rent, or transfer your data to any external database.</li>
-            </ul>
             <div className="legal-text">
-              <p>To request deletion, email <a href="mailto:info@jamanvaaar.com" style={{ color: 'var(--primary-red)', textDecoration: 'underline' }}>info@jamanvaaar.com</a> with subject <strong>"Delete My Data"</strong>.</p>
+              <p>
+                For information about mailbox retention or to request deletion, contact
+                {' '}<a href="mailto:info@jamanvaaar.com" style={{ color: 'var(--primary-red)', textDecoration: 'underline' }}>info@jamanvaaar.com</a>.
+              </p>
             </div>
           </section>
 
@@ -332,18 +334,22 @@ const Privacy = () => {
             <span className="section-label">Section 07</span>
             <h2 className="section-heading-premium">Do We Share Your Personal Data?</h2>
             <div className="legal-text">
-              <p>We do not sell, trade, rent, or commercially transfer your personal data to any third party — ever.</p>
+              <p>
+                We do not sell your personal data or use it for third-party advertising. We use
+                service providers to host this website and deliver booking enquiries as described below.
+              </p>
             </div>
             <ul className="legal-list">
               <li>
-                <strong>a) Technology Service Providers</strong>
-                <br />Our website runs on WordPress with Elementor. These platforms process form
-                submissions as part of their service but do not use your data for their own purposes.
+                <strong>a) Website Hosting and Email Delivery</strong>
+                <br />Hostinger hosts this website and provides the SMTP service used to deliver
+                booking enquiries to our business mailbox.
               </li>
               <li>
                 <strong>b) WhatsApp (Meta Platforms, Inc.)</strong>
-                <br />Booking confirmations and reminders are sent via WhatsApp. We do not instruct Meta
-                to use your data for advertising.
+                <br />The WhatsApp link opens a separate conversation; booking form details are not
+                automatically sent through it. Information you choose to share in WhatsApp is
+                handled under Meta's privacy terms.
               </li>
               <li>
                 <strong>c) Legal Obligation</strong>
@@ -421,7 +427,7 @@ const Privacy = () => {
               <li>Our website is secured with SSL/TLS encryption (HTTPS).</li>
               <li>Access to reservation data is limited strictly to Tejal Rakesh Mehta and authorised team members.</li>
               <li>We do not store payment card details. Payments are via UPI or bank transfer only.</li>
-              <li>Our WordPress website is maintained with regular security updates.</li>
+              <li>Booking enquiries are sent to Hostinger SMTP using TLS with certificate verification enabled.</li>
               <li>We do not transmit your personal data over unsecured channels.</li>
             </ul>
           </section>
